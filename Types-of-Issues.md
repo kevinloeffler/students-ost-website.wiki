@@ -7,4 +7,4 @@ You have found a bug? Open an [issue](https://github.com/kevinloeffler/students-
 No one likes typos. Open an [issue](https://github.com/kevinloeffler/students-ost-website/issues), mark it as "typo" and specify where exactly on the page you have found it.
 
 3. **Feature**  
-If you want to propose a new feature that is missing in your opinion you can open an [issue](https://github.com/kevinloeffler/students-ost-website/issues) where you describe your idea. The more detailed the easier it is for us to understand your vision.
+If you want to propose a new feature that is missing in your opinion you can open an [issue](https://github.com/kevinloeffler/students-ost-website/issues) where you describe your idea. The more detailed the easier it is for us to understand your vision. Mark your issue as "feature".
